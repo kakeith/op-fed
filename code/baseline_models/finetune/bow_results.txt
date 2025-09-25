@@ -1,0 +1,465 @@
+Loading opfed_v1.csv data...
+Dataset shape: (1044, 13)
+Columns: ['Unnamed: 0.1', 'Unnamed: 0', 'unique_id', 'speaker', 'sentence', 'utterance', '-5 sentences', '-200+ tokens', '1_opinion', '2_mp', '3_mp_context', '4_stance_nli', '5_stance_nli_context']
+0 1_opinion
+Num after removing ambiguous= 1042
+
+Target column 1_opinion unique values:
+1_opinion
+yes    546
+no     496
+Name: count, dtype: int64
+Y shape: (1042,)
+
+Initializing 4-fold cross validation...
+
+Initializing CountVectorizer...
+
+Initializing Logistic Regression model...
+
+============================================================
+4-FOLD CROSS VALIDATION RESULTS
+============================================================
+
+--- FOLD 1 ---
+Training set size: 781
+Test set size: 261
+Vectorizing training data...
+Training vectors shape: (781, 271)
+Vectorizing test data...
+Test vectors shape: (261, 271)
+Training Logistic Regression model...
+Making predictions...
+Fold 1 - Accuracy: 0.5977
+Fold 1 - F1 Score (weighted): 0.5991
+
+Top 10 features by absolute coefficient (Fold 1):
+important: 1.6699
+little: 1.5867
+people: -1.3029
+say: 1.2919
+hope: 1.2833
+think: 1.2190
+best: 1.2060
+december: -1.2051
+understand: -1.1333
+numbers: -1.0966
+
+--- FOLD 2 ---
+Training set size: 781
+Test set size: 261
+Vectorizing training data...
+Training vectors shape: (781, 267)
+Vectorizing test data...
+Test vectors shape: (261, 267)
+Training Logistic Regression model...
+Making predictions...
+Fold 2 - Accuracy: 0.6207
+Fold 2 - F1 Score (weighted): 0.6205
+
+--- FOLD 3 ---
+Training set size: 782
+Test set size: 260
+Vectorizing training data...
+Training vectors shape: (782, 267)
+Vectorizing test data...
+Test vectors shape: (260, 267)
+Training Logistic Regression model...
+Making predictions...
+Fold 3 - Accuracy: 0.6231
+Fold 3 - F1 Score (weighted): 0.6227
+
+--- FOLD 4 ---
+Training set size: 782
+Test set size: 260
+Vectorizing training data...
+Training vectors shape: (782, 270)
+Vectorizing test data...
+Test vectors shape: (260, 270)
+Training Logistic Regression model...
+Making predictions...
+Fold 4 - Accuracy: 0.6000
+Fold 4 - F1 Score (weighted): 0.5988
+
+============================================================
+OVERALL METRICS ACROSS ALL FOLDS
+============================================================
+
+Overall Accuracy: 0.6104
+Overall F1 Score (weighted): 0.6104
+Overall Precision (weighted): 0.6129
+Overall Recall (weighted): 0.6104
+
+Total samples evaluated: 1042
+Cross validation completed successfully!
+========================================
+1 2_mp
+Num after removing ambiguous= 485
+
+Target column 2_mp unique values:
+2_mp
+yes    272
+no     213
+Name: count, dtype: int64
+Y shape: (485,)
+
+Initializing 4-fold cross validation...
+
+Initializing CountVectorizer...
+
+Initializing Logistic Regression model...
+
+============================================================
+4-FOLD CROSS VALIDATION RESULTS
+============================================================
+
+--- FOLD 1 ---
+Training set size: 363
+Test set size: 122
+Vectorizing training data...
+Training vectors shape: (363, 99)
+Vectorizing test data...
+Test vectors shape: (122, 99)
+Training Logistic Regression model...
+Making predictions...
+Fold 1 - Accuracy: 0.5738
+Fold 1 - F1 Score (weighted): 0.5719
+
+Top 10 features by absolute coefficient (Fold 1):
+policy: 1.4907
+rates: 1.3809
+m1: 1.2703
+risks: 1.2473
+right: 1.1712
+funds: 1.1102
+m2: 1.0936
+say: -1.0208
+reason: 1.0136
+monetary: 0.9683
+
+--- FOLD 2 ---
+Training set size: 364
+Test set size: 121
+Vectorizing training data...
+Training vectors shape: (364, 106)
+Vectorizing test data...
+Test vectors shape: (121, 106)
+Training Logistic Regression model...
+Making predictions...
+Fold 2 - Accuracy: 0.6777
+Fold 2 - F1 Score (weighted): 0.6746
+
+--- FOLD 3 ---
+Training set size: 364
+Test set size: 121
+Vectorizing training data...
+Training vectors shape: (364, 110)
+Vectorizing test data...
+Test vectors shape: (121, 110)
+Training Logistic Regression model...
+Making predictions...
+Fold 3 - Accuracy: 0.5868
+Fold 3 - F1 Score (weighted): 0.5697
+
+--- FOLD 4 ---
+Training set size: 364
+Test set size: 121
+Vectorizing training data...
+Training vectors shape: (364, 103)
+Vectorizing test data...
+Test vectors shape: (121, 103)
+Training Logistic Regression model...
+Making predictions...
+Fold 4 - Accuracy: 0.5702
+Fold 4 - F1 Score (weighted): 0.5704
+
+============================================================
+OVERALL METRICS ACROSS ALL FOLDS
+============================================================
+
+Overall Accuracy: 0.6021
+Overall F1 Score (weighted): 0.5983
+Overall Precision (weighted): 0.6332
+Overall Recall (weighted): 0.6021
+
+Total samples evaluated: 485
+Cross validation completed successfully!
+========================================
+2 3_mp_context
+
+Target column 3_mp_context unique values:
+3_mp_context
+no     143
+yes     99
+Name: count, dtype: int64
+Y shape: (242,)
+
+Initializing 4-fold cross validation...
+
+Initializing CountVectorizer...
+
+Initializing Logistic Regression model...
+
+============================================================
+4-FOLD CROSS VALIDATION RESULTS
+============================================================
+
+--- FOLD 1 ---
+Training set size: 181
+Test set size: 61
+Vectorizing training data...
+Training vectors shape: (181, 49)
+Vectorizing test data...
+Test vectors shape: (61, 49)
+Training Logistic Regression model...
+Making predictions...
+Fold 1 - Accuracy: 0.7377
+Fold 1 - F1 Score (weighted): 0.7393
+
+Top 10 features by absolute coefficient (Fold 1):
+rates: 2.0575
+m2: 1.4807
+m1: 1.4494
+tightening: 1.3772
+policy: 1.2709
+right: -1.1014
+funds: 0.9877
+time: -0.9519
+don: 0.9245
+discount: 0.9116
+
+--- FOLD 2 ---
+Training set size: 181
+Test set size: 61
+Vectorizing training data...
+Training vectors shape: (181, 46)
+Vectorizing test data...
+Test vectors shape: (61, 46)
+Training Logistic Regression model...
+Making predictions...
+Fold 2 - Accuracy: 0.8361
+Fold 2 - F1 Score (weighted): 0.8281
+
+--- FOLD 3 ---
+Training set size: 182
+Test set size: 60
+Vectorizing training data...
+Training vectors shape: (182, 41)
+Vectorizing test data...
+Test vectors shape: (60, 41)
+Training Logistic Regression model...
+Making predictions...
+Fold 3 - Accuracy: 0.8500
+Fold 3 - F1 Score (weighted): 0.8456
+
+--- FOLD 4 ---
+Training set size: 182
+Test set size: 60
+Vectorizing training data...
+Training vectors shape: (182, 37)
+Vectorizing test data...
+Test vectors shape: (60, 37)
+Training Logistic Regression model...
+Making predictions...
+Fold 4 - Accuracy: 0.7833
+Fold 4 - F1 Score (weighted): 0.7772
+
+============================================================
+OVERALL METRICS ACROSS ALL FOLDS
+============================================================
+
+Overall Accuracy: 0.8017
+Overall F1 Score (weighted): 0.7970
+Overall Precision (weighted): 0.8042
+Overall Recall (weighted): 0.8017
+
+Total samples evaluated: 242
+Cross validation completed successfully!
+========================================
+3 4_stance_nli
+Num after removing ambiguous= 159
+
+Target column 4_stance_nli unique values:
+4_stance_nli
+contradiction    94
+entailment       47
+neutral          18
+Name: count, dtype: int64
+Y shape: (159,)
+
+Initializing 4-fold cross validation...
+
+Initializing CountVectorizer...
+
+Initializing Logistic Regression model...
+
+============================================================
+4-FOLD CROSS VALIDATION RESULTS
+============================================================
+
+--- FOLD 1 ---
+Training set size: 119
+Test set size: 40
+Vectorizing training data...
+Training vectors shape: (119, 22)
+Vectorizing test data...
+Test vectors shape: (40, 22)
+Training Logistic Regression model...
+Making predictions...
+Fold 1 - Accuracy: 0.3750
+Fold 1 - F1 Score (weighted): 0.3603
+
+Top 10 features by absolute coefficient (Fold 1):
+time: 0.7711
+rate: -0.7070
+support: 0.6434
+chairman: -0.4998
+economy: 0.4382
+m1: -0.4367
+growth: 0.4141
+like: -0.4120
+funds: 0.3184
+think: 0.2551
+
+--- FOLD 2 ---
+Training set size: 119
+Test set size: 40
+Vectorizing training data...
+Training vectors shape: (119, 32)
+Vectorizing test data...
+Test vectors shape: (40, 32)
+Training Logistic Regression model...
+Making predictions...
+Fold 2 - Accuracy: 0.3000
+Fold 2 - F1 Score (weighted): 0.2840
+
+--- FOLD 3 ---
+Training set size: 119
+Test set size: 40
+Vectorizing training data...
+Training vectors shape: (119, 28)
+Vectorizing test data...
+Test vectors shape: (40, 28)
+Training Logistic Regression model...
+Making predictions...
+Fold 3 - Accuracy: 0.3000
+Fold 3 - F1 Score (weighted): 0.2945
+
+--- FOLD 4 ---
+Training set size: 120
+Test set size: 39
+Vectorizing training data...
+Training vectors shape: (120, 28)
+Vectorizing test data...
+Test vectors shape: (39, 28)
+Training Logistic Regression model...
+Making predictions...
+Fold 4 - Accuracy: 0.2821
+Fold 4 - F1 Score (weighted): 0.2821
+
+============================================================
+OVERALL METRICS ACROSS ALL FOLDS
+============================================================
+
+Overall Accuracy: 0.3145
+Overall F1 Score (weighted): 0.3111
+Overall Precision (weighted): 0.3755
+Overall Recall (weighted): 0.3145
+
+Total samples evaluated: 159
+Cross validation completed successfully!
+========================================
+4 5_stance_nli_context
+
+Target column 5_stance_nli_context unique values:
+5_stance_nli_context
+no     138
+yes     24
+Name: count, dtype: int64
+Y shape: (162,)
+
+Initializing 4-fold cross validation...
+
+Initializing CountVectorizer...
+
+Initializing Logistic Regression model...
+
+============================================================
+4-FOLD CROSS VALIDATION RESULTS
+============================================================
+
+--- FOLD 1 ---
+Training set size: 121
+Test set size: 41
+Vectorizing training data...
+Training vectors shape: (121, 26)
+Vectorizing test data...
+Test vectors shape: (41, 26)
+Training Logistic Regression model...
+Making predictions...
+Fold 1 - Accuracy: 0.6341
+Fold 1 - F1 Score (weighted): 0.5944
+
+Top 10 features by absolute coefficient (Fold 1):
+rates: 1.6099
+funds: -1.0676
+inflation: 0.9813
+point: 0.9033
+economy: 0.8835
+percent: 0.8828
+growth: -0.8780
+long: 0.8626
+need: 0.7915
+like: -0.7754
+
+--- FOLD 2 ---
+Training set size: 121
+Test set size: 41
+Vectorizing training data...
+Training vectors shape: (121, 24)
+Vectorizing test data...
+Test vectors shape: (41, 24)
+Training Logistic Regression model...
+Making predictions...
+Fold 2 - Accuracy: 0.7561
+Fold 2 - F1 Score (weighted): 0.7561
+
+--- FOLD 3 ---
+Training set size: 122
+Test set size: 40
+Vectorizing training data...
+Training vectors shape: (122, 26)
+Vectorizing test data...
+Test vectors shape: (40, 26)
+Training Logistic Regression model...
+Making predictions...
+Fold 3 - Accuracy: 0.7500
+Fold 3 - F1 Score (weighted): 0.7922
+
+--- FOLD 4 ---
+Training set size: 122
+Test set size: 40
+Vectorizing training data...
+Training vectors shape: (122, 27)
+Vectorizing test data...
+Test vectors shape: (40, 27)
+Training Logistic Regression model...
+Making predictions...
+Fold 4 - Accuracy: 0.7750
+Fold 4 - F1 Score (weighted): 0.8524
+
+============================================================
+OVERALL METRICS ACROSS ALL FOLDS
+============================================================
+
+Overall Accuracy: 0.7284
+Overall F1 Score (weighted): 0.7467
+Overall Precision (weighted): 0.7692
+Overall Recall (weighted): 0.7284
+
+Total samples evaluated: 162
+Cross validation completed successfully!
+========================================
+Accuracy for latex: 
+0.61&0.6&0.8&0.31&0.73
+************************************************************
