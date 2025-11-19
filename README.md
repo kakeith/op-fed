@@ -63,6 +63,7 @@ This folder contains scripts to gather descriptive statistics of the `Op-Fed` da
 - `descibe.py` creates Table 6 in the appendix with the per-label breakdown of examples as well as inner-annotator agreement levels. 
 - Run `transcript_location.py` to create Figure 3, "Opinions are expressed later in transcripts." 
 - The script `hand_selected_examples.ipynb`creates Table 9. 
+- The script `score_analysis.ipynb` creates Table 13 (in the appendix). 
 
 ### `code/active_learning/`
 
