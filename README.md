@@ -1,7 +1,7 @@
 # Op-Fed
 
-This repository hosts the code and data to support the paper `"Op-Fed: Opinion, Stance, and Monetary Policy
-Annotations on FOMC Transcripts Using Active Learning"` by Alisa Kanganis and Katherine A. Keith. 
+This repository hosts the code and data to support the paper [Op-Fed: Opinion, Stance, and Monetary Policy
+Annotations on FOMC Transcripts Using Active Learning](https://arxiv.org/abs/2509.13539) by Alisa Kanganis and Katherine A. Keith. 
 
 If you use this data or code, please cite our paper: 
 ```
