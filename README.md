@@ -5,12 +5,12 @@ Annotations on FOMC Transcripts Using Active Learning"` by Alisa Kanganis and Ka
 
 If you use this data or code, please cite our paper: 
 ```
-@misc{kanganis2025
-  author   = {Kanganis, Alisa and Keith, Katherine A.},
-  title    = {Op-Fed: Opinion, Stance, and Monetary Policy Annotations on FOMC Transcripts Using Active Learning},
-  year     = {2025},
-  url      = {https://arxiv.org/pdf/2509.13539},
-  note     = {Preprint}
+@inproceedings{kanganis2026,
+  author    = {Kanganis, Alisa and Keith, Katherine A.},
+  title     = {Op-Fed: Opinion, Stance, and Monetary Policy Annotations on FOMC Transcripts Using Active Learning},
+  booktitle = {Findings of the Association for Computational Linguistics (ACL Findings)},
+  year      = {2026},
+  note      = {Forthcoming}
 }
 ```
 **Corresponding author**: Email Katie Keith, kak5@williams.edu
